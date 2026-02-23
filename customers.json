@@ -1,0 +1,232 @@
+{
+  "AC-0001": {
+    "_comment": "long-standing customer",
+    "current_limit": 2000.0,
+    "gross_income": 85000.0,
+    "months_active": 24,
+    "customer_attributes": {
+      "home_owner": true,
+      "is_investor": true
+    }
+  },
+  "AC-0002": {
+    "_comment": "new customer",
+    "current_limit": 500.0,
+    "gross_income": 45000.0,
+    "months_active": 2,
+    "customer_attributes": {
+      "home_owner": false,
+      "is_investor": false
+    }
+  },
+  "AC-0003": {
+    "_comment": "renter",
+    "current_limit": 5000.0,
+    "gross_income": 60000.0,
+    "months_active": 18,
+    "customer_attributes": {
+      "home_owner": false,
+      "is_investor": true
+    }
+  },
+  "AC-0004": {
+    "_comment": "student",
+    "current_limit": 300.0,
+    "gross_income": 12000.0,
+    "months_active": 4,
+    "customer_attributes": {
+      "home_owner": false,
+      "is_investor": false
+    }
+  },
+  "AC-0005": {
+    "_comment": "high net worth",
+    "current_limit": 15000.0,
+    "gross_income": 450000.0,
+    "months_active": 48,
+    "customer_attributes": {
+      "home_owner": true,
+      "is_investor": true
+    }
+  },
+  "AC-0006": {
+    "_comment": "small business owner",
+    "current_limit": 8000.0,
+    "gross_income": 110000.0,
+    "months_active": 36,
+    "customer_attributes": {
+      "home_owner": true,
+      "is_investor": true
+    }
+  },
+  "AC-0007": {
+    "_comment": "recent grad",
+    "current_limit": 1000.0,
+    "gross_income": 48000.0,
+    "months_active": 8,
+    "customer_attributes": {
+      "home_owner": false,
+      "is_investor": false
+    }
+  },
+  "AC-0008": {
+    "_comment": "retiree",
+    "current_limit": 5000.0,
+    "gross_income": 65000.0,
+    "months_active": 120,
+    "customer_attributes": {
+      "home_owner": true,
+      "is_investor": true
+    }
+  },
+  "AC-0009": {
+    "_comment": "gig worker",
+    "current_limit": 1500.0,
+    "gross_income": 35000.0,
+    "months_active": 12,
+    "customer_attributes": {
+      "home_owner": false,
+      "is_investor": false
+    }
+  },
+  "AC-0010": {
+    "_comment": "young professional",
+    "current_limit": 3000.0,
+    "gross_income": 95000.0,
+    "months_active": 14,
+    "customer_attributes": {
+      "home_owner": false,
+      "is_investor": true
+    }
+  },
+  "AC-0011": {
+    "_comment": "established family",
+    "current_limit": 10000.0,
+    "gross_income": 120000.0,
+    "months_active": 60,
+    "customer_attributes": {
+      "home_owner": true,
+      "is_investor": false
+    }
+  },
+  "AC-0012": {
+    "_comment": "new immigrant",
+    "current_limit": 500.0,
+    "gross_income": 30000.0,
+    "months_active": 3,
+    "customer_attributes": {
+      "home_owner": false,
+      "is_investor": false
+    }
+  },
+  "AC-0013": {
+    "_comment": "tech worker",
+    "current_limit": 12000.0,
+    "gross_income": 190000.0,
+    "months_active": 24,
+    "customer_attributes": {
+      "home_owner": false,
+      "is_investor": true
+    }
+  },
+  "AC-0014": {
+    "_comment": "teacher",
+    "current_limit": 4000.0,
+    "gross_income": 58000.0,
+    "months_active": 48,
+    "customer_attributes": {
+      "home_owner": true,
+      "is_investor": false
+    }
+  },
+  "AC-0015": {
+    "_comment": "freelancer",
+    "current_limit": 2500.0,
+    "gross_income": 70000.0,
+    "months_active": 18,
+    "customer_attributes": {
+      "home_owner": true,
+      "is_investor": true
+    }
+  },
+  "AC-0016": {
+    "_comment": "part-time student",
+    "current_limit": 500.0,
+    "gross_income": 18000.0,
+    "months_active": 6,
+    "customer_attributes": {
+      "home_owner": false,
+      "is_investor": false
+    }
+  },
+  "AC-0017": {
+    "_comment": "mid-level manager",
+    "current_limit": 7500.0,
+    "gross_income": 135000.0,
+    "months_active": 30,
+    "customer_attributes": {
+      "home_owner": true,
+      "is_investor": true
+    }
+  },
+  "AC-0018": {
+    "_comment": "sales rep",
+    "current_limit": 6000.0,
+    "gross_income": 90000.0,
+    "months_active": 20,
+    "customer_attributes": {
+      "home_owner": false,
+      "is_investor": false
+    }
+  },
+  "AC-0019": {
+    "_comment": "doctor",
+    "current_limit": 20000.0,
+    "gross_income": 320000.0,
+    "months_active": 36,
+    "customer_attributes": {
+      "home_owner": true,
+      "is_investor": true
+    }
+  },
+  "AC-0020": {
+    "_comment": "nurse",
+    "current_limit": 5500.0,
+    "gross_income": 82000.0,
+    "months_active": 28,
+    "customer_attributes": {
+      "home_owner": true,
+      "is_investor": false
+    }
+  },
+  "AC-0021": {
+    "_comment": "construction worker",
+    "current_limit": 3500.0,
+    "gross_income": 62000.0,
+    "months_active": 15,
+    "customer_attributes": {
+      "home_owner": false,
+      "is_investor": false
+    }
+  },
+  "AC-0022": {
+    "_comment": "artist",
+    "current_limit": 2000.0,
+    "gross_income": 32000.0,
+    "months_active": 40,
+    "customer_attributes": {
+      "home_owner": false,
+      "is_investor": true
+    }
+  },
+  "AC-0023": {
+    "_comment": "consultant",
+    "current_limit": 9000.0,
+    "gross_income": 160000.0,
+    "months_active": 22,
+    "customer_attributes": {
+      "home_owner": true,
+      "is_investor": true
+    }
+  }
+}
