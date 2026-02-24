@@ -15,11 +15,11 @@ def run_test(name, data, expected_decision):
     
     # Visual summary
     if actual_decision == "APPROVED":
-        print("✅ 👍 Loan was approved")
+        print("✅ 👍 Credit Increase was approved")
     elif actual_decision == "REJECTED":
-        print("❌ 👎 Loan was rejected")
+        print("❌ 👎 Credit Increase was rejected")
     else:
-        print("⏳ 🔎 Loan is pending human review")
+        print("⏳ 🔎 Credit Increase is pending human review")
 
     print(f"Final Decision: {actual_decision}")
 

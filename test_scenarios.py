@@ -14,11 +14,11 @@ def run_test(name, data):
     
     # Visual summary
     if actual_decision == "APPROVED":
-        print("✅ 👍 Loan was approved")
+        print("✅ 👍 Credit Increase was approved")
     elif actual_decision == "REJECTED":
-        print("❌ 👎 Loan was rejected")
+        print("❌ 👎 Credit Increase was rejected")
     else:
-        print("⏳ 🔎 Loan is pending human review")
+        print("⏳ 🔎 Credit Increase is pending human review")
 
     print(f"Final Decision: {actual_decision}")
     print("Audit Trail Summary:")
@@ -159,7 +159,7 @@ def scenario_10_artist_business_tool():
     return run_test("SCENARIO 10: Artist - Studio Equipment", data)
 
 if __name__ == "__main__":
-    print("🧪 Running 10 Diverse Credit Increase Decider Scenarios")
+    print("Running 10 Diverse Credit Increase Decider Scenarios")
     scenario_1_high_net_worth_expansion()
     scenario_2_new_customer_violation()
     scenario_3_excessive_increase_violation()
